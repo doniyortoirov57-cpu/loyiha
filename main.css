@@ -1,0 +1,360 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    color: #fff;
+    overflow-x: hidden;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    animation: fadeDown 1s ease;
+}
+
+.header__logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.header__nav {
+    display: flex;
+    align-items: center;
+}
+
+.header__link {
+    margin-left: 25px;
+    text-decoration: none;
+    color: white;
+    position: relative;
+    transition: 0.3s;
+}
+
+.header__link::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background: white;
+    transition: 0.3s;
+}
+
+.header__link:hover::after {
+    width: 100%;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 60px;
+}
+
+.hero__content {
+    max-width: 500px;
+    animation: fadeLeft 1.2s ease;
+}
+
+.hero__title {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero__text {
+    margin-bottom: 25px;
+}
+
+.hero__btn {
+    padding: 12px 30px;
+    border: none;
+    background: white;
+    color: #dd2476;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero__btn:hover {
+    transform: scale(1.1);
+}
+
+.hero__image-wrapper {
+    animation: fadeRight 1.2s ease;
+}
+
+.hero__image {
+    width: 450px;
+    border-radius: 20px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.title {
+    color: #fff;
+    text-align: center;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration-line: none;
+}
+
+.services {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.services__title {
+    font-size: 36px;
+    margin-bottom: 50px;
+    animation: fadeUp 1s ease;
+}
+
+.services__grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.services__card {
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 15px;
+    width: 250px;
+    text-align: center;
+    transition: 0.4s;
+    animation: fadeUp 1.5s ease;
+}
+
+.services__card:hover {
+    transform: translateY(-15px);
+    background: rgba(255,255,255,0.2);
+}
+
+.menu {
+    padding: 80px 20px;
+    text-align: center;
+    background: #fff;
+    color: #333;
+}
+
+.menu__title {
+    font-size: 36px;
+    margin-bottom: 50px;
+    animation: fadeUp 1s ease;
+}
+
+.menu__grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.menu__card {
+    background: white;
+    width: 280px;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: 0.4s;
+    animation: fadeUp 1.5s ease;
+}
+
+.menu__card:hover {
+    transform: translateY(-15px);
+}
+
+.menu__img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.menu__name {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.menu__price {
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #dd2476;
+}
+
+.menu__btn {
+    padding: 10px 20px;
+    border: none;
+    background: #dd2476;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu__btn:hover {
+    background: #ff512f;
+    transform: scale(1.05);
+}
+
+.about {
+    padding: 80px 60px;
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+    color: #333;
+}
+
+.about__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.about__image-wrapper {
+    flex: 1;
+    animation: fadeLeft 1.2s ease;
+}
+
+.about__image {
+    width: 100%;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+
+.about__image:hover {
+    transform: scale(1.05);
+}
+
+.about__content {
+    flex: 1;
+    animation: fadeRight 1.2s ease;
+}
+
+.about__title {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about__text {
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.about__btn {
+    padding: 12px 30px;
+    border: none;
+    background: #dd2476;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.about__btn:hover {
+    background: #ff512f;
+    transform: scale(1.1);
+}
+
+.contact {
+    padding: 80px 20px;
+    text-align: center;
+    background: #1e293b;
+}
+
+.contact__title {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.contact__form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: auto;
+}
+
+.contactinput, .contacttextarea {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: none;
+}
+
+.contact__btn {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #dd2476;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact__btn:hover {
+    background: #ff512f;
+    transform: scale(1.05);
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.2);
+}
+
+@keyframes fadeLeft {
+    from {opacity: 0; transform: translateX(-80px);}
+    to {opacity: 1; transform: translateX(0);}
+}
+
+@keyframes fadeRight {
+    from {opacity: 0; transform: translateX(80px);}
+    to {opacity: 1; transform: translateX(0);}
+}
+
+@keyframes fadeUp {
+    from {opacity: 0; transform: translateY(50px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeDown {
+    from {opacity: 0; transform: translateY(-50px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes float {
+    0% {transform: translateY(0px);}
+    50% {transform: translateY(-15px);}
+    100% {transform: translateY(0px);}
+}
+
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero__image {
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .servicesgrid, .menugrid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about__container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
